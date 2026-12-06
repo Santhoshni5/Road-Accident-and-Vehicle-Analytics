@@ -32,6 +32,10 @@ The project uses the following datasets:
 - Multiple chart types
 - Filters and slicers for exploring data
 
+ ## Dashboard Preview
+
+- ![Road Accident & Vehicle Analytics Dashboard](Road_Accident_Vehicle_Dashboard.png)
+
 ## Project Files
 
 | File | Description |
